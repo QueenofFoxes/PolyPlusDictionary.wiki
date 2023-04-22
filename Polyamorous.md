@@ -1,0 +1,1 @@
+Polyamory is a form of ethical, or consensual, non-monogamy that involves having romantic or sexual relationships with multiple partners at the same time. Ethical, or consensual, non-monogamy describes relationships in which all parties are aware of and consent to practice non-monogamy
